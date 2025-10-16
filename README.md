@@ -100,7 +100,7 @@ kubectl -n argocd get secret argocd-initial-admin-secret \
 
 Clone this GitHub repo and explore the folder:
 
-git clone https://github.com/your-username/argo-demo-app.git
+git clone https://github.com/Cloud-with-sam/Gitops-project-2
 cd argo-demo-app
 
 📁 Folder Structure:
