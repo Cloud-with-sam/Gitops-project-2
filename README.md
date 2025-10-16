@@ -163,8 +163,8 @@ Click → Sync → and the new version will be deployed
 ✅ Alternatively, Enable Auto-Sync to do this automatically
 
 📸 Screenshots
+<img width="1919" height="1076" alt="Screenshot 2025-10-16 235608" src="https://github.com/user-attachments/assets/fb7fb9e3-e0fe-4fdf-96c6-a2d21483da40" />
 
-Add screenshots here:
 
 ArgoCD UI showing synced app
 
